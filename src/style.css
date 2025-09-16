@@ -1,0 +1,126 @@
+/* Body & Background  */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #111;
+    background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+    transition: all 0.3s ease;
+}
+
+/* App Header  */
+.app-header {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: orange;
+    margin-bottom: 30px;
+}
+
+/* Weather Card  */
+.weather-card {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.weather-icon {
+    max-width: 80px;
+    margin-bottom: 10px;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+/* Metric Card Gradients */
+.metric-card {
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, background 0.5s ease;
+    color: #fff;
+}
+
+.metric-card.temperature {
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+}
+
+.metric-card.humidity {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.metric-card.wind-speed {
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+.metric-card.precipitation {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.metric-card.pressure {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+.metric-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Metric Text */
+.metric-title {
+    font-size: 0.9rem;
+    margin: 5px 0;
+}
+
+.metric-value {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+/* Form & Buttons  */
+.form-control {
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    padding: 8px 14px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+.btn-success {
+    border-radius: 12px;
+    padding: 6px 14px;
+    border: none;
+    transition: background 0.3s ease;
+}
+
+.btn-success:hover {
+    background: #218838;
+}
+
+/* Responsive  */
+@media(max-width:768px) {
+    .d-flex {
+        flex-direction: column;
+    }
+
+    .form-control {
+        width: 100%;
+    }
+
+    .btn-success {
+        margin-top: 10px;
+    }
+}
