@@ -1,5 +1,7 @@
 # 🌤️ Weather Now App
 
+**Candidate ID:** Naukri0925
+
 A modern, responsive **React Weather App** that displays **live weather** for any city using the **Open-Meteo API**. The app shows temperature, weather condition, humidity, wind speed, pressure, precipitation, and includes a **dynamic weather icon**. It also supports **auto-refresh every 5 minutes** and manual city search.
 
 ---
@@ -48,3 +50,4 @@ npm install
 ```bash
 npm start
 ```
+
